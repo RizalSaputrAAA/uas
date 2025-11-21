@@ -5,7 +5,7 @@ ini_set('display_errors', 1);
 $servername = "localhost";
 $username = "root";
 $password = "";
-$database = "toko_system2";
+$database = "toko";
 
 // Koneksi database
 $conn = mysqli_connect($servername, $username, $password, $database);

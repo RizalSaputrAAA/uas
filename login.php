@@ -9,7 +9,7 @@
     $servername = "localhost";
     $username = "root";
     $password = "";
-    $database = "toko_system2";
+    $database = "toko";
 
     $conn = mysqli_connect($servername, $username, $password, $database);
 
